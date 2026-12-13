@@ -40,6 +40,7 @@ API REST desarrollada con Java, Spring Boot y Maven para la gestión integral de
 ./mvnw clean package -DskipTests
 docker build -t mini-inventario-backend .
 docker run -p 8085:8085 mini-inventario-backend
+```
 
 ## Tecnologías
 
