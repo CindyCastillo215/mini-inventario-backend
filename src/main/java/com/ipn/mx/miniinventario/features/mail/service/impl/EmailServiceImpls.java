@@ -30,8 +30,8 @@ public class EmailServiceImpls implements EmailService {
             helper.setSubject(asunto);
             helper.setText(texto, true);
             helper.setTo(to);
-            helper.setCc("2632ckcs@gmail.com");
-            helper.setBcc("castillosurianocindykaren@gmail.com");
+            helper.setCc("${MAIL_USERNAME:tu_correo@ejemplo.com}");
+            helper.setBcc("${MAIL_USERNAME:otro_correo@ejemplo.com}");
             mailSender.send(mensaje);
         }
         catch (Exception ex){
